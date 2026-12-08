@@ -9,7 +9,7 @@
  * Author URI: https://spatie.be
  * License: MIT
  * Requires PHP: 8.0
- * Tested up to: 7.1
+ * Tested up to: 7.2
  */
 
 use Spatie\WordPressRay\Ray;
