@@ -2,6 +2,10 @@
 
 All notable changes to `wordpress-ray` will be documented in this file.
 
+## 1.7.12 - 2026-12-09
+
+- Mark the plugin as compatible with WordPress 7.2.
+
 ## 1.6.0 - 2022-12-26
 
 - require PHP 8
