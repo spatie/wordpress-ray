@@ -19,10 +19,10 @@
     ],
     "require": {
         "php": "^8.0",
+        "automattic/jetpack-autoloader": "^3.1",
         "ramsey/uuid": "^4.9.1",
         "spatie/backtrace": "^1.8.1",
-        "spatie/ray": "^1.44.1",
-        "automattic/jetpack-autoloader": "^2.12"
+        "spatie/ray": "^1.44.1"
     },
     "require-dev": {
         "bamarni/composer-bin-plugin": "^1.8.3",
